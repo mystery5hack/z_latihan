@@ -1,2 +1,3 @@
-# z_latihan1
-Ini latihan git branch
+# z_latihan1 terbit
+menjelang siang  
+hari ini hair apa  
