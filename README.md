@@ -1,4 +1,4 @@
 # z_latihan1 terbit
 menjelang siang  
-hari ini hair apa  minggu
+hari ini hair apa  minggu  
 Halo apa kabhar? kuch kuch hotahe
