@@ -7,4 +7,3 @@ hari ini hair apa  minggu
 Halo apa kabhar? kuch kuch hotahe  
 tambah#1  
 tambah#2  
-tambah#3
