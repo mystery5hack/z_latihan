@@ -2,6 +2,7 @@
 menjelang siang  
 hari ini hair apa  
 tambah#1  
+tambah#2  
 hari ini hair apa  minggu  
 Halo apa kabhar? kuch kuch hotahe  
 tambah#1  
