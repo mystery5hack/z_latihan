@@ -8,4 +8,5 @@ Halo apa kabhar? kuch kuch hotahe
 tambah#1  
 tambah#2  
 tambah#3  
-commit#1
+commit#1  
+commit#2  
