@@ -13,4 +13,4 @@ commit#2
 commit#3  
 squash#1com  
 squash#2com  
-squash#3  
+squash#3com  
