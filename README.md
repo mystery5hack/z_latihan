@@ -11,6 +11,6 @@ tambah#3
 commit#1  
 commit#2  
 commit#3  
-squash#1  
-squash#2  
-squash#3  
+squash#1com  
+squash#2com  
+squash#3com  
